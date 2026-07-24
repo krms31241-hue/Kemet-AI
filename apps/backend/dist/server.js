@@ -22,3 +22,5 @@ export function createHttpServer() {
     app.use(errorMiddleware);
     return app;
 }
+const app = createHttpServer();
+export default app;
