@@ -11,7 +11,7 @@ export function createHttpServer() {
   const app = express();
 
   app.use(cors());
-// app.use(helmet());
+  // app.use(helmet());
   app.use(compression());
   app.use(express.json());
   app.use(cookieParser());
@@ -29,3 +29,7 @@ export function createHttpServer() {
 
   return app;
 }
+
+const app = createHttpServer();
+
+export default app;
