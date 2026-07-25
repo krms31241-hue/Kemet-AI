@@ -14,6 +14,10 @@ coverage/
 .env.*
 !.env.example
 
+# Audit / report artifacts
+kemet-full-audit.txt
+*-audit.txt
+
 # Logs
 *.log
 npm-debug.log*
@@ -31,6 +35,8 @@ Thumbs.db
 # Vercel
 .vercel/
 
-# Prisma
-prisma/dev.db
-prisma/dev.db-journal
+# Prisma (local SQLite artifacts)
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
